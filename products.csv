@@ -1,0 +1,651 @@
+product_id,product_name,category,price
+1,Cashmere Sweater Plus,Fashion,33.02
+2,Gourmet Olive Oil Classic,Grocery,10.8
+3,Performance T-Shirt Classic,Fashion,208.49
+4,Matte Lipstick,Beauty,128.62
+5,Wireless Earbuds Classic,Electronics,111.28
+6,Board Game Bundle Mini,Toys & Games,77.21
+7,Facial Cleansing Brush Limited,Beauty,24.73
+8,Gluten-Free Baking Mix Pro,Grocery,16.08
+9,Nail Care Set Mini,Beauty,126.49
+10,3D Puzzle Classic,Toys & Games,88.38
+11,Gourmet Olive Oil,Grocery,17.41
+12,STEM Robotics Kit Classic,Toys & Games,42.73
+13,Nail Care Set Classic,Beauty,89.95
+14,Moisturizing Cream XL,Beauty,64.03
+15,Slim Fit Jeans Classic,Fashion,210.65
+16,Gourmet Olive Oil Plus,Grocery,73.35
+17,Mechanical Keyboard Plus,Electronics,69.69
+18,Performance T-Shirt,Fashion,216.28
+19,Kids Tablet Limited,Toys & Games,166.93
+20,Camping Tent Plus,Sports & Outdoors,404.82
+21,Water Filter Pitcher Mini,Home & Kitchen,241.39
+22,Interactive Plush Toy Pro,Toys & Games,160.99
+23,Fitness Tracker,Sports & Outdoors,394.31
+24,Water Filter Pitcher Classic,Home & Kitchen,187.67
+25,Blender Classic,Home & Kitchen,186.33
+26,Smart Thermostat Mini,Home & Kitchen,45.11
+27,Essential Oil Diffuser Plus,Home & Kitchen,290.47
+28,Bluetooth Tracker Plus,Electronics,409.57
+29,Matte Lipstick Classic,Beauty,80.29
+30,Athletic Sneakers Plus,Fashion,227.67
+31,Noise Cancelling Headphones Plus,Electronics,234.55
+32,Fitness Tracker Classic,Sports & Outdoors,77.17
+33,Inflatable Paddle Board XL,Sports & Outdoors,347.78
+34,3D Puzzle Mini,Toys & Games,78.22
+35,Portable Speaker Classic,Electronics,253.51
+36,Yoga Mat Limited,Sports & Outdoors,402.21
+37,3D Puzzle,Toys & Games,31.95
+38,Kids Tablet,Toys & Games,74.4
+39,Breakfast Cereal Variety XL,Grocery,45.06
+40,Building Block Set,Toys & Games,171.06
+41,Moisturizing Cream Classic,Beauty,110.21
+42,Interactive Plush Toy,Toys & Games,59.25
+43,Robot Vacuum,Home & Kitchen,326.67
+44,Hair Styling Kit Plus,Beauty,124.96
+45,Smart Thermostat,Home & Kitchen,271.29
+46,Noise Cancelling Headphones Classic,Electronics,450.29
+47,Moisturizing Cream Plus,Beauty,12.59
+48,STEM Robotics Kit XL,Toys & Games,177.74
+49,Artisan Pasta Pack XL,Grocery,63.46
+50,Espresso Maker Limited,Home & Kitchen,289.88
+51,Mechanical Keyboard Limited,Electronics,319.25
+52,Yoga Pants Plus,Fashion,293.26
+53,Kids Tablet Mini,Toys & Games,84.23
+54,Cashmere Sweater Plus,Fashion,244.34
+55,Essential Oil Diffuser XL,Home & Kitchen,253.0
+56,Remote Control Car Classic,Toys & Games,137.06
+57,Gluten-Free Baking Mix Limited,Grocery,60.31
+58,Mountain Bike Helmet Pro,Sports & Outdoors,145.38
+59,Remote Control Car Limited,Toys & Games,75.08
+60,Board Game Bundle Limited,Toys & Games,128.12
+61,Smart Thermostat Limited,Home & Kitchen,65.93
+62,Winter Coat XL,Fashion,178.78
+63,Interactive Plush Toy Limited,Toys & Games,145.13
+64,Breakfast Cereal Variety Classic,Grocery,37.99
+65,Noise Cancelling Headphones,Electronics,220.39
+66,Wireless Earbuds Pro,Electronics,169.14
+67,Gourmet Olive Oil Mini,Grocery,56.52
+68,Air Fryer Limited,Home & Kitchen,279.99
+69,Air Fryer Mini,Home & Kitchen,289.49
+70,Portable Speaker Limited,Electronics,340.2
+71,Hair Styling Kit XL,Beauty,119.45
+72,Breakfast Cereal Variety Limited,Grocery,55.18
+73,Fragrance Mist Plus,Beauty,143.07
+74,Art & Craft Supplies XL,Toys & Games,24.36
+75,Remote Control Car Pro,Toys & Games,122.98
+76,Artisan Pasta Pack Classic,Grocery,24.01
+77,Art & Craft Supplies Classic,Toys & Games,117.38
+78,Kids Tablet Classic,Toys & Games,141.14
+79,Cookware Set Plus,Home & Kitchen,85.78
+80,Building Block Set Pro,Toys & Games,182.47
+81,Building Block Set Plus,Toys & Games,22.07
+82,Cashmere Sweater Pro,Fashion,64.06
+83,Breakfast Cereal Variety,Grocery,31.47
+84,Board Game Bundle,Toys & Games,41.74
+85,Slim Fit Jeans Classic,Fashion,280.07
+86,Inflatable Paddle Board Plus,Sports & Outdoors,478.41
+87,Adjustable Dumbbells,Sports & Outdoors,475.03
+88,Designer Handbag Pro,Fashion,164.77
+89,Gourmet Olive Oil Plus,Grocery,46.56
+90,Matte Lipstick Mini,Beauty,42.3
+91,Smart Thermostat Mini,Home & Kitchen,144.46
+92,Water Filter Pitcher XL,Home & Kitchen,292.58
+93,STEM Robotics Kit,Toys & Games,131.4
+94,Hair Styling Kit Limited,Beauty,96.08
+95,Mountain Bike Helmet,Sports & Outdoors,416.78
+96,Yoga Pants Classic,Fashion,283.6
+97,Facial Cleansing Brush XL,Beauty,111.18
+98,Gaming Mouse XL,Electronics,410.27
+99,Nail Care Set,Beauty,52.61
+100,Kids Tablet Mini,Toys & Games,104.42
+101,Smart Watch Classic,Electronics,291.09
+102,Noise Cancelling Headphones Pro,Electronics,350.65
+103,Herbal Tea Sampler Classic,Grocery,56.66
+104,Protein Snack Box Pro,Grocery,46.18
+105,Interactive Plush Toy Limited,Toys & Games,157.12
+106,Smart Watch,Electronics,255.65
+107,Slim Fit Jeans,Fashion,39.51
+108,Cookware Set XL,Home & Kitchen,51.54
+109,Herbal Tea Sampler Mini,Grocery,36.94
+110,Fragrance Mist Plus,Beauty,55.35
+111,Matte Lipstick XL,Beauty,12.81
+112,Building Block Set Classic,Toys & Games,144.8
+113,Noise Cancelling Headphones Mini,Electronics,466.62
+114,4K Monitor Classic,Electronics,357.65
+115,Camping Tent Mini,Sports & Outdoors,464.27
+116,Fragrance Mist Plus,Beauty,124.63
+117,Bluetooth Tracker Pro,Electronics,289.06
+118,Essential Oil Diffuser Classic,Home & Kitchen,284.2
+119,Inflatable Paddle Board Limited,Sports & Outdoors,107.7
+120,Art & Craft Supplies,Toys & Games,111.31
+121,Hiking Backpack,Sports & Outdoors,48.98
+122,Running Shoes XL,Sports & Outdoors,339.28
+123,4K Monitor Pro,Electronics,385.73
+124,Art & Craft Supplies Pro,Toys & Games,86.8
+125,Board Game Bundle Pro,Toys & Games,47.01
+126,Inflatable Paddle Board Pro,Sports & Outdoors,90.79
+127,STEM Robotics Kit Classic,Toys & Games,145.68
+128,Yoga Mat Limited,Sports & Outdoors,340.51
+129,Athletic Sneakers Mini,Fashion,46.5
+130,3D Puzzle Mini,Toys & Games,77.14
+131,Kids Tablet,Toys & Games,64.61
+132,Portable Speaker Mini,Electronics,267.64
+133,Cashmere Sweater Limited,Fashion,182.57
+134,Adjustable Dumbbells Classic,Sports & Outdoors,206.58
+135,Moisturizing Cream,Beauty,54.91
+136,Herbal Tea Sampler Limited,Grocery,60.53
+137,Facial Cleansing Brush Classic,Beauty,61.25
+138,Art & Craft Supplies Plus,Toys & Games,95.54
+139,Cashmere Sweater Plus,Fashion,173.47
+140,Blender Classic,Home & Kitchen,118.8
+141,Gourmet Olive Oil XL,Grocery,21.95
+142,Building Block Set Limited,Toys & Games,28.12
+143,Wireless Earbuds Classic,Electronics,310.85
+144,Hair Styling Kit,Beauty,87.57
+145,Yoga Mat Limited,Sports & Outdoors,469.96
+146,Yoga Pants Pro,Fashion,268.6
+147,Inflatable Paddle Board Pro,Sports & Outdoors,291.74
+148,Camping Tent Plus,Sports & Outdoors,233.86
+149,Portable Speaker Classic,Electronics,482.8
+150,Hiking Backpack Classic,Sports & Outdoors,320.11
+151,Moisturizing Cream Pro,Beauty,89.59
+152,Hiking Backpack Limited,Sports & Outdoors,445.17
+153,Slim Fit Jeans Pro,Fashion,232.21
+154,Blender Mini,Home & Kitchen,147.22
+155,Portable Speaker XL,Electronics,457.48
+156,Yoga Pants Plus,Fashion,276.01
+157,Wireless Earbuds Limited,Electronics,194.83
+158,Remote Control Car Classic,Toys & Games,144.09
+159,Hiking Backpack Plus,Sports & Outdoors,400.21
+160,Athletic Sneakers XL,Fashion,89.44
+161,Essential Oil Diffuser Mini,Home & Kitchen,290.52
+162,Winter Coat Classic,Fashion,153.99
+163,Fitness Tracker XL,Sports & Outdoors,531.29
+164,Moisturizing Cream Pro,Beauty,22.56
+165,Remote Control Car Pro,Toys & Games,41.14
+166,Smart Thermostat XL,Home & Kitchen,258.54
+167,Portable Speaker Plus,Electronics,414.03
+168,Building Block Set Plus,Toys & Games,132.49
+169,Hair Styling Kit XL,Beauty,34.09
+170,Imported Chocolate,Grocery,25.3
+171,Espresso Maker Pro,Home & Kitchen,230.45
+172,Smart Watch,Electronics,123.85
+173,Essential Oil Diffuser XL,Home & Kitchen,339.16
+174,STEM Robotics Kit Limited,Toys & Games,141.67
+175,Breakfast Cereal Variety,Grocery,23.38
+176,Yoga Mat Classic,Sports & Outdoors,301.48
+177,Essential Oil Diffuser XL,Home & Kitchen,74.67
+178,Hiking Backpack XL,Sports & Outdoors,403.64
+179,Leather Jacket Limited,Fashion,210.97
+180,Matte Lipstick Pro,Beauty,63.81
+181,Blender,Home & Kitchen,93.75
+182,Imported Chocolate Classic,Grocery,18.62
+183,Smart Watch Plus,Electronics,454.72
+184,Fitness Tracker Classic,Sports & Outdoors,330.04
+185,Protein Snack Box,Grocery,42.24
+186,Air Fryer Classic,Home & Kitchen,246.14
+187,Fragrance Mist Mini,Beauty,131.85
+188,Interactive Plush Toy Pro,Toys & Games,178.29
+189,Fragrance Mist Mini,Beauty,92.7
+190,Building Block Set Plus,Toys & Games,38.3
+191,Hair Styling Kit Classic,Beauty,23.48
+192,Running Shoes Mini,Sports & Outdoors,133.5
+193,STEM Robotics Kit XL,Toys & Games,105.92
+194,Fitness Tracker Plus,Sports & Outdoors,400.71
+195,Art & Craft Supplies Plus,Toys & Games,78.03
+196,Essential Oil Diffuser Limited,Home & Kitchen,216.32
+197,Yoga Pants XL,Fashion,121.38
+198,Yoga Pants Classic,Fashion,76.03
+199,Yoga Mat Pro,Sports & Outdoors,237.5
+200,Yoga Mat Mini,Sports & Outdoors,592.4
+201,Adjustable Dumbbells Classic,Sports & Outdoors,429.95
+202,Board Game Bundle Classic,Toys & Games,165.31
+203,Portable Speaker Plus,Electronics,401.4
+204,Blender Pro,Home & Kitchen,191.67
+205,Gluten-Free Baking Mix Classic,Grocery,47.09
+206,STEM Robotics Kit Pro,Toys & Games,82.7
+207,STEM Robotics Kit Classic,Toys & Games,30.85
+208,Water Filter Pitcher XL,Home & Kitchen,168.32
+209,4K Monitor Pro,Electronics,215.88
+210,Fitness Tracker Limited,Sports & Outdoors,245.6
+211,Facial Cleansing Brush Limited,Beauty,144.0
+212,Smart Watch Limited,Electronics,271.47
+213,Portable Speaker Classic,Electronics,344.6
+214,Breakfast Cereal Variety Pro,Grocery,10.39
+215,Mountain Bike Helmet XL,Sports & Outdoors,122.28
+216,Gaming Mouse Pro,Electronics,343.76
+217,Blender Mini,Home & Kitchen,278.5
+218,Yoga Pants Plus,Fashion,183.1
+219,Fitness Tracker Limited,Sports & Outdoors,428.88
+220,4K Monitor Limited,Electronics,422.39
+221,Adjustable Dumbbells Mini,Sports & Outdoors,577.93
+222,Designer Handbag XL,Fashion,288.66
+223,Fragrance Mist XL,Beauty,12.64
+224,Essential Oil Diffuser XL,Home & Kitchen,63.07
+225,4K Monitor Mini,Electronics,475.16
+226,Breakfast Cereal Variety XL,Grocery,65.73
+227,Inflatable Paddle Board Limited,Sports & Outdoors,279.15
+228,Nail Care Set Classic,Beauty,45.33
+229,Winter Coat Limited,Fashion,148.0
+230,Fitness Tracker Plus,Sports & Outdoors,91.74
+231,Mechanical Keyboard Limited,Electronics,403.9
+232,Robot Vacuum Classic,Home & Kitchen,130.03
+233,Slim Fit Jeans Limited,Fashion,252.01
+234,Cookware Set,Home & Kitchen,156.66
+235,Art & Craft Supplies,Toys & Games,111.49
+236,Water Filter Pitcher Mini,Home & Kitchen,142.13
+237,Inflatable Paddle Board Pro,Sports & Outdoors,568.65
+238,Kids Tablet Plus,Toys & Games,143.26
+239,Robot Vacuum Classic,Home & Kitchen,113.93
+240,Robot Vacuum Classic,Home & Kitchen,108.9
+241,Adjustable Dumbbells Pro,Sports & Outdoors,472.11
+242,Noise Cancelling Headphones Limited,Electronics,479.1
+243,Hydrating Serum Classic,Beauty,129.42
+244,Bluetooth Tracker Mini,Electronics,328.3
+245,Facial Cleansing Brush Plus,Beauty,37.05
+246,Breakfast Cereal Variety Plus,Grocery,23.77
+247,Hiking Backpack,Sports & Outdoors,326.77
+248,Nail Care Set XL,Beauty,16.46
+249,Yoga Pants Classic,Fashion,211.17
+250,Water Filter Pitcher,Home & Kitchen,252.44
+251,Sunscreen SPF 50 Limited,Beauty,13.15
+252,Kids Tablet Plus,Toys & Games,116.1
+253,Performance T-Shirt XL,Fashion,260.32
+254,Cookware Set Pro,Home & Kitchen,115.21
+255,Adjustable Dumbbells Mini,Sports & Outdoors,130.57
+256,Hair Styling Kit Plus,Beauty,108.0
+257,Performance T-Shirt Classic,Fashion,131.17
+258,Moisturizing Cream XL,Beauty,29.97
+259,Mountain Bike Helmet Classic,Sports & Outdoors,82.33
+260,Designer Handbag XL,Fashion,140.02
+261,Hair Styling Kit Pro,Beauty,121.61
+262,Board Game Bundle Plus,Toys & Games,155.19
+263,Essential Oil Diffuser Plus,Home & Kitchen,72.03
+264,Gluten-Free Baking Mix Classic,Grocery,42.55
+265,Slim Fit Jeans Plus,Fashion,46.71
+266,Air Fryer Pro,Home & Kitchen,289.42
+267,Matte Lipstick Plus,Beauty,114.01
+268,Performance T-Shirt Mini,Fashion,175.9
+269,Breakfast Cereal Variety Mini,Grocery,9.41
+270,Gaming Mouse Classic,Electronics,354.81
+271,Mountain Bike Helmet XL,Sports & Outdoors,355.56
+272,Board Game Bundle Classic,Toys & Games,64.52
+273,Winter Coat Classic,Fashion,225.23
+274,Mechanical Keyboard XL,Electronics,177.94
+275,Board Game Bundle Classic,Toys & Games,44.16
+276,Gluten-Free Baking Mix Plus,Grocery,52.82
+277,Running Shoes Classic,Sports & Outdoors,545.66
+278,Smart Watch Mini,Electronics,151.7
+279,Cashmere Sweater Limited,Fashion,93.89
+280,Interactive Plush Toy Mini,Toys & Games,169.46
+281,Gluten-Free Baking Mix Limited,Grocery,49.67
+282,Fragrance Mist Pro,Beauty,37.19
+283,Smart Watch Limited,Electronics,154.58
+284,Athletic Sneakers Pro,Fashion,65.73
+285,Noise Cancelling Headphones,Electronics,470.56
+286,Hydrating Serum,Beauty,117.62
+287,Camping Tent,Sports & Outdoors,175.65
+288,Blender Limited,Home & Kitchen,327.11
+289,Facial Cleansing Brush Pro,Beauty,45.89
+290,Winter Coat Limited,Fashion,54.4
+291,Hiking Backpack,Sports & Outdoors,45.18
+292,Performance T-Shirt Classic,Fashion,152.32
+293,Breakfast Cereal Variety XL,Grocery,39.58
+294,Board Game Bundle XL,Toys & Games,118.98
+295,Interactive Plush Toy XL,Toys & Games,126.32
+296,Inflatable Paddle Board Mini,Sports & Outdoors,301.47
+297,Blender Plus,Home & Kitchen,127.52
+298,Facial Cleansing Brush Pro,Beauty,53.59
+299,Smart Watch Mini,Electronics,178.04
+300,Fitness Tracker Limited,Sports & Outdoors,554.28
+301,Artisan Pasta Pack Mini,Grocery,8.65
+302,Facial Cleansing Brush XL,Beauty,43.68
+303,Gaming Mouse Pro,Electronics,234.28
+304,Running Shoes Plus,Sports & Outdoors,168.44
+305,Interactive Plush Toy Classic,Toys & Games,80.83
+306,Athletic Sneakers Plus,Fashion,194.09
+307,Inflatable Paddle Board Mini,Sports & Outdoors,397.21
+308,Inflatable Paddle Board Plus,Sports & Outdoors,132.91
+309,Smart Watch Pro,Electronics,179.32
+310,3D Puzzle XL,Toys & Games,93.78
+311,3D Puzzle Pro,Toys & Games,70.79
+312,Air Fryer XL,Home & Kitchen,36.08
+313,4K Monitor Mini,Electronics,105.27
+314,Hydrating Serum Pro,Beauty,24.36
+315,Bluetooth Tracker Pro,Electronics,202.86
+316,Winter Coat Mini,Fashion,148.83
+317,Organic Coffee Beans Mini,Grocery,13.7
+318,Gourmet Olive Oil,Grocery,26.92
+319,Matte Lipstick XL,Beauty,76.41
+320,Cookware Set Classic,Home & Kitchen,151.1
+321,Noise Cancelling Headphones Classic,Electronics,370.61
+322,Nail Care Set Pro,Beauty,113.05
+323,Portable Speaker Plus,Electronics,379.9
+324,Portable Speaker Plus,Electronics,224.11
+325,Performance T-Shirt Pro,Fashion,195.17
+326,Noise Cancelling Headphones Mini,Electronics,265.55
+327,Designer Handbag Mini,Fashion,267.51
+328,Herbal Tea Sampler,Grocery,24.75
+329,Sunscreen SPF 50,Beauty,34.93
+330,Athletic Sneakers Plus,Fashion,239.96
+331,Wireless Earbuds XL,Electronics,401.56
+332,Moisturizing Cream Mini,Beauty,117.6
+333,Espresso Maker Plus,Home & Kitchen,58.25
+334,Adjustable Dumbbells Classic,Sports & Outdoors,383.83
+335,Gaming Mouse Limited,Electronics,118.26
+336,Camping Tent Pro,Sports & Outdoors,305.02
+337,Performance T-Shirt Classic,Fashion,268.7
+338,Kids Tablet,Toys & Games,134.93
+339,Leather Jacket Mini,Fashion,270.63
+340,Nail Care Set XL,Beauty,52.38
+341,3D Puzzle Pro,Toys & Games,113.61
+342,Adjustable Dumbbells Mini,Sports & Outdoors,445.4
+343,Leather Jacket,Fashion,167.72
+344,Facial Cleansing Brush Classic,Beauty,48.08
+345,Winter Coat,Fashion,236.26
+346,Running Shoes Limited,Sports & Outdoors,131.5
+347,Gaming Mouse Classic,Electronics,328.09
+348,Athletic Sneakers Limited,Fashion,289.81
+349,Imported Chocolate Pro,Grocery,45.21
+350,Moisturizing Cream XL,Beauty,50.79
+351,Sunscreen SPF 50,Beauty,25.19
+352,Building Block Set,Toys & Games,160.32
+353,Espresso Maker Classic,Home & Kitchen,39.01
+354,Bluetooth Tracker Pro,Electronics,93.44
+355,Running Shoes Limited,Sports & Outdoors,306.21
+356,Inflatable Paddle Board,Sports & Outdoors,235.29
+357,Camping Tent,Sports & Outdoors,558.94
+358,Water Filter Pitcher Classic,Home & Kitchen,54.59
+359,Organic Coffee Beans Mini,Grocery,47.62
+360,Sunscreen SPF 50 Classic,Beauty,109.06
+361,Breakfast Cereal Variety XL,Grocery,10.89
+362,4K Monitor,Electronics,474.07
+363,Camping Tent,Sports & Outdoors,441.25
+364,Running Shoes Pro,Sports & Outdoors,135.85
+365,Kids Tablet XL,Toys & Games,123.81
+366,Essential Oil Diffuser Limited,Home & Kitchen,62.76
+367,Art & Craft Supplies Limited,Toys & Games,94.82
+368,Interactive Plush Toy,Toys & Games,44.02
+369,Essential Oil Diffuser XL,Home & Kitchen,137.0
+370,Water Filter Pitcher Mini,Home & Kitchen,317.8
+371,Adjustable Dumbbells Classic,Sports & Outdoors,238.37
+372,Imported Chocolate Classic,Grocery,59.54
+373,Mountain Bike Helmet XL,Sports & Outdoors,338.19
+374,Facial Cleansing Brush Mini,Beauty,143.75
+375,Fragrance Mist,Beauty,111.5
+376,Slim Fit Jeans XL,Fashion,56.82
+377,Slim Fit Jeans Mini,Fashion,294.63
+378,Smart Thermostat,Home & Kitchen,275.89
+379,Remote Control Car XL,Toys & Games,103.96
+380,Hiking Backpack,Sports & Outdoors,46.66
+381,Leather Jacket Pro,Fashion,93.2
+382,Mountain Bike Helmet Pro,Sports & Outdoors,172.08
+383,Athletic Sneakers XL,Fashion,130.94
+384,Blender Limited,Home & Kitchen,132.9
+385,Moisturizing Cream Plus,Beauty,125.12
+386,Building Block Set XL,Toys & Games,126.75
+387,Mechanical Keyboard,Electronics,400.05
+388,Gluten-Free Baking Mix Mini,Grocery,70.47
+389,Fragrance Mist Classic,Beauty,28.51
+390,Herbal Tea Sampler Limited,Grocery,54.35
+391,Fitness Tracker Limited,Sports & Outdoors,471.24
+392,Hydrating Serum Mini,Beauty,83.84
+393,Leather Jacket Mini,Fashion,159.67
+394,Espresso Maker,Home & Kitchen,244.56
+395,Nail Care Set Classic,Beauty,93.53
+396,Camping Tent Pro,Sports & Outdoors,272.93
+397,Imported Chocolate Pro,Grocery,17.39
+398,Bluetooth Tracker XL,Electronics,384.39
+399,Running Shoes Mini,Sports & Outdoors,73.84
+400,Running Shoes Classic,Sports & Outdoors,425.58
+401,Gourmet Olive Oil Plus,Grocery,47.71
+402,Fragrance Mist Limited,Beauty,90.27
+403,Mountain Bike Helmet Pro,Sports & Outdoors,66.12
+404,Imported Chocolate Mini,Grocery,56.62
+405,Camping Tent,Sports & Outdoors,410.58
+406,Sunscreen SPF 50 Mini,Beauty,38.1
+407,Slim Fit Jeans Classic,Fashion,104.35
+408,Winter Coat XL,Fashion,59.83
+409,Portable Speaker Pro,Electronics,357.41
+410,Blender,Home & Kitchen,265.67
+411,Espresso Maker Classic,Home & Kitchen,295.38
+412,Slim Fit Jeans Mini,Fashion,213.26
+413,4K Monitor Plus,Electronics,261.04
+414,Designer Handbag Limited,Fashion,169.64
+415,Cookware Set XL,Home & Kitchen,183.57
+416,Board Game Bundle Limited,Toys & Games,136.58
+417,Mechanical Keyboard XL,Electronics,456.72
+418,Fitness Tracker Mini,Sports & Outdoors,122.76
+419,Designer Handbag Classic,Fashion,214.03
+420,Slim Fit Jeans Plus,Fashion,202.33
+421,Noise Cancelling Headphones Plus,Electronics,346.17
+422,Art & Craft Supplies Classic,Toys & Games,33.77
+423,Yoga Pants Pro,Fashion,293.34
+424,Camping Tent Mini,Sports & Outdoors,303.2
+425,Camping Tent Pro,Sports & Outdoors,139.15
+426,Hydrating Serum,Beauty,45.89
+427,Inflatable Paddle Board Mini,Sports & Outdoors,306.22
+428,Board Game Bundle,Toys & Games,75.34
+429,Performance T-Shirt Limited,Fashion,103.65
+430,Inflatable Paddle Board Classic,Sports & Outdoors,60.59
+431,Yoga Pants Classic,Fashion,296.3
+432,Inflatable Paddle Board Pro,Sports & Outdoors,112.08
+433,Moisturizing Cream,Beauty,111.99
+434,Mountain Bike Helmet Plus,Sports & Outdoors,162.97
+435,Essential Oil Diffuser Mini,Home & Kitchen,320.12
+436,Winter Coat XL,Fashion,55.9
+437,Board Game Bundle XL,Toys & Games,109.2
+438,Herbal Tea Sampler Classic,Grocery,17.81
+439,Board Game Bundle Plus,Toys & Games,188.25
+440,Gourmet Olive Oil Limited,Grocery,74.25
+441,Smart Thermostat,Home & Kitchen,207.35
+442,Building Block Set Pro,Toys & Games,70.26
+443,Air Fryer Classic,Home & Kitchen,130.98
+444,Fragrance Mist Mini,Beauty,72.69
+445,Breakfast Cereal Variety Pro,Grocery,63.32
+446,Smart Watch Pro,Electronics,60.79
+447,Inflatable Paddle Board XL,Sports & Outdoors,350.48
+448,Robot Vacuum Pro,Home & Kitchen,248.96
+449,Athletic Sneakers Limited,Fashion,237.35
+450,Water Filter Pitcher Limited,Home & Kitchen,236.86
+451,Essential Oil Diffuser Plus,Home & Kitchen,180.63
+452,Robot Vacuum Pro,Home & Kitchen,39.31
+453,Organic Coffee Beans Mini,Grocery,75.46
+454,Robot Vacuum Classic,Home & Kitchen,94.46
+455,Water Filter Pitcher Classic,Home & Kitchen,226.46
+456,Art & Craft Supplies Classic,Toys & Games,94.61
+457,Essential Oil Diffuser Plus,Home & Kitchen,277.39
+458,Running Shoes Limited,Sports & Outdoors,204.6
+459,Fitness Tracker XL,Sports & Outdoors,87.75
+460,Hydrating Serum Pro,Beauty,83.06
+461,Hydrating Serum XL,Beauty,65.07
+462,Organic Coffee Beans Pro,Grocery,28.67
+463,Facial Cleansing Brush Classic,Beauty,125.38
+464,Moisturizing Cream Plus,Beauty,52.34
+465,Smart Watch Plus,Electronics,422.45
+466,Matte Lipstick Limited,Beauty,80.59
+467,Espresso Maker Plus,Home & Kitchen,161.34
+468,Hydrating Serum Pro,Beauty,74.15
+469,Kids Tablet Plus,Toys & Games,30.69
+470,Leather Jacket Limited,Fashion,224.31
+471,Noise Cancelling Headphones Limited,Electronics,251.23
+472,Athletic Sneakers XL,Fashion,217.04
+473,Board Game Bundle Plus,Toys & Games,110.76
+474,Smart Watch Mini,Electronics,303.47
+475,Board Game Bundle Pro,Toys & Games,166.17
+476,Air Fryer Plus,Home & Kitchen,127.58
+477,3D Puzzle Mini,Toys & Games,124.0
+478,Smart Watch Pro,Electronics,50.59
+479,Breakfast Cereal Variety,Grocery,40.56
+480,Artisan Pasta Pack XL,Grocery,65.33
+481,Yoga Mat Pro,Sports & Outdoors,149.49
+482,3D Puzzle Plus,Toys & Games,86.37
+483,Wireless Earbuds Pro,Electronics,445.98
+484,Designer Handbag,Fashion,70.76
+485,Gaming Mouse,Electronics,114.42
+486,4K Monitor Mini,Electronics,463.17
+487,Noise Cancelling Headphones Plus,Electronics,496.18
+488,Cookware Set XL,Home & Kitchen,240.5
+489,Board Game Bundle Plus,Toys & Games,145.38
+490,Slim Fit Jeans,Fashion,234.18
+491,Performance T-Shirt Plus,Fashion,248.67
+492,Imported Chocolate Classic,Grocery,47.08
+493,Winter Coat Pro,Fashion,53.17
+494,Breakfast Cereal Variety Mini,Grocery,45.42
+495,Mountain Bike Helmet Limited,Sports & Outdoors,145.0
+496,Noise Cancelling Headphones XL,Electronics,377.38
+497,Building Block Set Plus,Toys & Games,140.99
+498,Inflatable Paddle Board Plus,Sports & Outdoors,374.48
+499,Cashmere Sweater XL,Fashion,180.04
+500,Adjustable Dumbbells Pro,Sports & Outdoors,377.6
+501,Nail Care Set Plus,Beauty,122.69
+502,Mountain Bike Helmet Limited,Sports & Outdoors,191.74
+503,Air Fryer,Home & Kitchen,36.68
+504,Building Block Set Limited,Toys & Games,162.56
+505,Imported Chocolate Plus,Grocery,11.23
+506,Designer Handbag,Fashion,198.37
+507,Remote Control Car Mini,Toys & Games,152.49
+508,Cashmere Sweater XL,Fashion,173.0
+509,Organic Coffee Beans,Grocery,56.69
+510,Yoga Pants Limited,Fashion,178.3
+511,Smart Watch Pro,Electronics,197.73
+512,Winter Coat Plus,Fashion,242.23
+513,Board Game Bundle Plus,Toys & Games,42.04
+514,Sunscreen SPF 50 Plus,Beauty,119.41
+515,Hydrating Serum Classic,Beauty,83.39
+516,Adjustable Dumbbells XL,Sports & Outdoors,332.6
+517,Smart Thermostat Classic,Home & Kitchen,322.18
+518,Gluten-Free Baking Mix,Grocery,76.84
+519,Slim Fit Jeans Mini,Fashion,294.41
+520,Board Game Bundle XL,Toys & Games,120.39
+521,Blender Classic,Home & Kitchen,279.35
+522,Performance T-Shirt Limited,Fashion,27.86
+523,Matte Lipstick Plus,Beauty,132.16
+524,Winter Coat Classic,Fashion,285.2
+525,Cookware Set Pro,Home & Kitchen,64.91
+526,Organic Coffee Beans Classic,Grocery,22.35
+527,Bluetooth Tracker XL,Electronics,60.22
+528,Moisturizing Cream Pro,Beauty,58.6
+529,Facial Cleansing Brush Classic,Beauty,56.85
+530,Protein Snack Box Classic,Grocery,77.74
+531,Hiking Backpack Pro,Sports & Outdoors,440.9
+532,Fragrance Mist Limited,Beauty,130.48
+533,Wireless Earbuds Mini,Electronics,468.55
+534,Building Block Set Mini,Toys & Games,96.24
+535,Noise Cancelling Headphones XL,Electronics,393.78
+536,Remote Control Car,Toys & Games,115.5
+537,Designer Handbag Mini,Fashion,75.16
+538,Cashmere Sweater XL,Fashion,108.36
+539,Matte Lipstick Mini,Beauty,32.46
+540,Athletic Sneakers,Fashion,287.32
+541,Camping Tent Pro,Sports & Outdoors,336.41
+542,Adjustable Dumbbells Mini,Sports & Outdoors,106.25
+543,Remote Control Car XL,Toys & Games,57.6
+544,4K Monitor XL,Electronics,450.51
+545,Yoga Mat,Sports & Outdoors,99.66
+546,Hydrating Serum,Beauty,64.55
+547,Mechanical Keyboard Plus,Electronics,129.54
+548,Yoga Mat XL,Sports & Outdoors,229.13
+549,Designer Handbag Limited,Fashion,231.35
+550,Protein Snack Box Classic,Grocery,62.27
+551,Hiking Backpack,Sports & Outdoors,491.58
+552,3D Puzzle,Toys & Games,94.27
+553,3D Puzzle Plus,Toys & Games,55.31
+554,Espresso Maker Classic,Home & Kitchen,315.62
+555,Performance T-Shirt Plus,Fashion,70.34
+556,Art & Craft Supplies Classic,Toys & Games,164.78
+557,Winter Coat Plus,Fashion,27.47
+558,Matte Lipstick Mini,Beauty,77.58
+559,Gourmet Olive Oil Mini,Grocery,62.52
+560,Hiking Backpack XL,Sports & Outdoors,84.08
+561,Protein Snack Box Mini,Grocery,47.49
+562,4K Monitor XL,Electronics,256.44
+563,Running Shoes Pro,Sports & Outdoors,381.38
+564,Hiking Backpack Plus,Sports & Outdoors,245.31
+565,Designer Handbag Classic,Fashion,213.34
+566,Fragrance Mist XL,Beauty,119.86
+567,Mountain Bike Helmet Pro,Sports & Outdoors,405.34
+568,Bluetooth Tracker,Electronics,315.47
+569,Sunscreen SPF 50 XL,Beauty,25.38
+570,Moisturizing Cream Mini,Beauty,142.96
+571,Noise Cancelling Headphones Limited,Electronics,415.33
+572,Imported Chocolate Mini,Grocery,43.09
+573,STEM Robotics Kit,Toys & Games,52.86
+574,Air Fryer Classic,Home & Kitchen,75.95
+575,Water Filter Pitcher XL,Home & Kitchen,122.28
+576,Yoga Mat Pro,Sports & Outdoors,143.05
+577,Cashmere Sweater XL,Fashion,241.42
+578,Remote Control Car Plus,Toys & Games,139.9
+579,Athletic Sneakers XL,Fashion,21.27
+580,Running Shoes Classic,Sports & Outdoors,98.22
+581,Slim Fit Jeans Mini,Fashion,271.3
+582,Wireless Earbuds Limited,Electronics,301.01
+583,Athletic Sneakers Classic,Fashion,98.02
+584,Portable Speaker Plus,Electronics,365.0
+585,Sunscreen SPF 50 Limited,Beauty,64.44
+586,Fragrance Mist XL,Beauty,40.94
+587,Water Filter Pitcher Pro,Home & Kitchen,89.23
+588,Sunscreen SPF 50 Classic,Beauty,69.16
+589,Leather Jacket Pro,Fashion,22.25
+590,STEM Robotics Kit Pro,Toys & Games,140.51
+591,Fragrance Mist Pro,Beauty,23.6
+592,Interactive Plush Toy Classic,Toys & Games,94.35
+593,Imported Chocolate XL,Grocery,20.77
+594,Running Shoes XL,Sports & Outdoors,495.72
+595,Sunscreen SPF 50 Pro,Beauty,37.45
+596,Fitness Tracker XL,Sports & Outdoors,310.94
+597,Kids Tablet Limited,Toys & Games,102.3
+598,Sunscreen SPF 50,Beauty,146.02
+599,Yoga Mat Limited,Sports & Outdoors,236.56
+600,Yoga Mat Limited,Sports & Outdoors,70.96
+601,Remote Control Car Plus,Toys & Games,104.95
+602,Camping Tent Pro,Sports & Outdoors,296.19
+603,Building Block Set Limited,Toys & Games,125.26
+604,Breakfast Cereal Variety XL,Grocery,11.75
+605,Slim Fit Jeans Plus,Fashion,146.13
+606,Sunscreen SPF 50 Plus,Beauty,60.35
+607,Breakfast Cereal Variety Mini,Grocery,19.89
+608,Remote Control Car Limited,Toys & Games,151.59
+609,Slim Fit Jeans Limited,Fashion,151.48
+610,Air Fryer Limited,Home & Kitchen,345.92
+611,Organic Coffee Beans Mini,Grocery,42.42
+612,Blender Classic,Home & Kitchen,279.8
+613,Leather Jacket XL,Fashion,97.67
+614,Breakfast Cereal Variety,Grocery,60.64
+615,Hiking Backpack XL,Sports & Outdoors,449.17
+616,3D Puzzle Mini,Toys & Games,155.56
+617,Designer Handbag Plus,Fashion,69.63
+618,Fitness Tracker Mini,Sports & Outdoors,589.86
+619,Espresso Maker Classic,Home & Kitchen,187.7
+620,Fragrance Mist Pro,Beauty,102.51
+621,Board Game Bundle Pro,Toys & Games,115.53
+622,Gluten-Free Baking Mix,Grocery,53.6
+623,Protein Snack Box,Grocery,19.9
+624,Nail Care Set Mini,Beauty,77.25
+625,Herbal Tea Sampler Plus,Grocery,56.53
+626,Nail Care Set Mini,Beauty,31.89
+627,Imported Chocolate,Grocery,28.5
+628,Artisan Pasta Pack Plus,Grocery,56.17
+629,Fitness Tracker,Sports & Outdoors,551.77
+630,Art & Craft Supplies Classic,Toys & Games,90.13
+631,Remote Control Car Mini,Toys & Games,62.04
+632,Protein Snack Box Mini,Grocery,54.46
+633,Nail Care Set Classic,Beauty,104.51
+634,Robot Vacuum XL,Home & Kitchen,136.97
+635,Board Game Bundle Mini,Toys & Games,110.28
+636,STEM Robotics Kit Classic,Toys & Games,26.82
+637,Matte Lipstick XL,Beauty,26.24
+638,Sunscreen SPF 50 Pro,Beauty,111.36
+639,Designer Handbag,Fashion,25.64
+640,Wireless Earbuds XL,Electronics,344.47
+641,Herbal Tea Sampler XL,Grocery,53.3
+642,Building Block Set,Toys & Games,164.02
+643,Essential Oil Diffuser Limited,Home & Kitchen,273.43
+644,Board Game Bundle,Toys & Games,136.04
+645,Cashmere Sweater Plus,Fashion,203.93
+646,Bluetooth Tracker Mini,Electronics,395.21
+647,Art & Craft Supplies Mini,Toys & Games,43.18
+648,4K Monitor Classic,Electronics,77.07
+649,Sunscreen SPF 50,Beauty,47.38
+650,Breakfast Cereal Variety Pro,Grocery,39.28
